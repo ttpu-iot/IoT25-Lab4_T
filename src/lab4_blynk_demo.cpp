@@ -49,6 +49,18 @@ BLYNK_WRITE(V0)
   digitalWrite(RED_PIN, value);
 }
 
+BLYNK_WRITE(V1)
+{   
+  int value = param.asInt(); // Get value as integer
+  digitalWrite(RED_PIN, value);
+}
+
+BLYNK_WRITE(V2)
+{   
+  int value = param.asInt(); // Get value as integer
+  digitalWrite(GREEN_PIN, value);
+}
+
 //----------------------------------------------
 // SETUP FUNCTION
 void setup(void) 
