@@ -11,9 +11,10 @@
 #define BLYNK_PRINT Serial
 
 #include <WiFi.h>
-#include <WiFiClient.h>
-#include <BlynkSimpleEsp32.h>
-// #include <BlynkSimpleEsp32_SSL.h>
+// #include <WiFiClient.h>
+#include <WiFiClientSecure.h>
+// #include <BlynkSimpleEsp32.h>
+#include <BlynkSimpleEsp32_SSL.h>
 
 #include <Wire.h>
 #include <hd44780.h>
@@ -80,8 +81,8 @@ void setup(void)
     lcd.print("Initializing...");
     delay(1000);
 
-    Blynk.begin(BLYNK_AUTH_TOKEN, ssid, pass);  
-    // Blynk.begin(BLYNK_AUTH_TOKEN, ssid, pass, "ny3.blynk.cloud", 80);
+    // Blynk.begin(BLYNK_AUTH_TOKEN, ssid, pass);  
+    Blynk.begin(BLYNK_AUTH_TOKEN, ssid, pass, "sgp1.blynk.cloud", 443);
 }
 
 
